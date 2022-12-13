@@ -1,0 +1,6 @@
+The list of known projects implementing Ledger in Rust:
+
+- https://github.com/ebcrowder/rust_ledger
+
+A [query](https://github.com/search?q=ledger+rust) on GitHub shows lots of pages of results. However, no vetting of other projects has been done. 
+Some have been advertised on Reddit and elsewhere. Their authors might be interested in pooling effort.
