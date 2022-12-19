@@ -1,3 +1,5 @@
+Additional resources: [[Parser Resources]].
+
 The list of known projects implementing Ledger in Rust:
 
 - https://github.com/ebcrowder/rust_ledger, uses YAML data format
