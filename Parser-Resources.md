@@ -5,7 +5,7 @@ An info-dump of resources potentially useful for the parser.
 Libraries that can be used to write a parser.
 
 - https://github.com/Geal/nom
-- chomsky
+- chomsky, [lib](https://lib.rs/crates/chumsky)
 
 # Existing Ledger parsers
 
