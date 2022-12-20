@@ -1,5 +1,9 @@
 An info-dump of resources potentially useful for the parser.
 
+# Existing Parsers
+
+- https://crates.io/crates/ledger-parser
+
 # Parser Infrastructure
 
 Libraries that can be used to write a parser.
