@@ -4,7 +4,7 @@ Resources for the test harness.
 
 ## ledger2beancount
 
-https://github.com/beancount/ledger2beancount/
+[repository](https://github.com/beancount/ledger2beancount/)
 
 This is a comprehensive collection of ledger journal samples. A parser should be able to parse all the provided samples correctly.
 The data files are in the `tests` subdirectory.
@@ -16,7 +16,7 @@ To be analyzed.
 
 # Guides
 
-- https://rust-cli.github.io/book/tutorial/testing.html
+- [Testing chapter](https://rust-cli.github.io/book/tutorial/testing.html) in CLI book
 
 # Libraries
 
