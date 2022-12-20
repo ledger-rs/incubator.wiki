@@ -12,7 +12,10 @@ The data files are in the `tests` subdirectory.
 ## ledger
 
 Ledger-cli contains a test harness.
-To be analyzed.
+
+After building, run `ctest`.
+
+Ref: [Testing With CMake and CTest](https://cmake.org/cmake/help/book/mastering-cmake/chapter/Testing%20With%20CMake%20and%20CTest.html)
 
 # Guides
 
