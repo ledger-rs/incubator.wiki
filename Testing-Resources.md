@@ -13,3 +13,11 @@ The tests are in the `tests` subdirectory.
 
 Ledger-cli contains a test harness.
 To be analyzed.
+
+# Guides
+
+- https://rust-cli.github.io/book/tutorial/testing.html
+
+# Libraries
+
+- https://en.wikipedia.org/wiki/Expect#Rust
