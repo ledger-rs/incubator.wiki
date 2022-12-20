@@ -2,7 +2,7 @@ An info-dump of resources potentially useful for the parser.
 
 # Existing Parsers
 
-- https://crates.io/crates/ledger-parser
+- ledger-parser, [crate](https://crates.io/crates/ledger-parser), [repo](https://github.com/marek-g/rust-ledger-parser)
 
 # Parser Infrastructure
 
