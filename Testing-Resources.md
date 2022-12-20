@@ -7,7 +7,7 @@ Resources for the test harness.
 https://github.com/beancount/ledger2beancount/
 
 This is a comprehensive collection of ledger journal samples. A parser should be able to parse all the provided samples correctly.
-The tests are in the `tests` subdirectory.
+The data files are in the `tests` subdirectory.
 
 ## ledger
 
