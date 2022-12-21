@@ -29,4 +29,4 @@ Ref: [Testing With CMake and CTest](https://cmake.org/cmake/help/book/mastering-
 
 ## shelltestrunner
 
-- [ ] To check
+- https://hackage.haskell.org/package/shelltestrunner
