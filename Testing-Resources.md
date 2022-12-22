@@ -17,6 +17,10 @@ After building, run `ctest`.
 
 Ref: [Testing With CMake and CTest](https://cmake.org/cmake/help/book/mastering-cmake/chapter/Testing%20With%20CMake%20and%20CTest.html)
 
+### hledger
+
+Ledger compatibility [test suite](https://github.com/simonmichael/hledger/tree/master/hledger/test/ledger-compat) contains Ledger tests converted to shelltestrunner format.
+
 # Guides
 
 - [Testing chapter](https://rust-cli.github.io/book/tutorial/testing.html) in CLI book
