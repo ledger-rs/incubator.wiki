@@ -41,6 +41,7 @@ Sample syntax:
 # Multiple tests sample.
 
 # Test 1
+
 $ ledger -f first.ledger bal
 >
              -20 EUR  Assets:Bank:MyBank:Checking
