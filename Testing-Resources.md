@@ -34,3 +34,24 @@ Ledger compatibility [test suite](https://github.com/simonmichael/hledger/tree/m
 ## shelltestrunner
 
 - https://hackage.haskell.org/package/shelltestrunner
+
+Sample syntax:
+```
+# Test Ledger
+# Multiple tests sample.
+
+# Test 1
+$ ledger -f first.ledger bal
+>
+             -20 EUR  Assets:Bank:EasyBank:Checking
+              20 EUR  Expenses:Food
+--------------------
+                   0
+
+# Test 2
+
+$ ledger -f first.ledger reg
+>
+22-Dec-10 Supermarket           Expenses:Food                20 EUR       20 EUR
+                                As:Ba:EasyBan:Checking      -20 EUR            0
+```
