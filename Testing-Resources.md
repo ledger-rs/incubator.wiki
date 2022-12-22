@@ -43,7 +43,7 @@ Sample syntax:
 # Test 1
 $ ledger -f first.ledger bal
 >
-             -20 EUR  Assets:Bank:EasyBank:Checking
+             -20 EUR  Assets:Bank:MyBank:Checking
               20 EUR  Expenses:Food
 --------------------
                    0
@@ -53,5 +53,5 @@ $ ledger -f first.ledger bal
 $ ledger -f first.ledger reg
 >
 22-Dec-10 Supermarket           Expenses:Food                20 EUR       20 EUR
-                                As:Ba:EasyBan:Checking      -20 EUR            0
+                                As:Ban:MyBank:Checking      -20 EUR            0
 ```
