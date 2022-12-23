@@ -3,7 +3,7 @@ An info-dump of resources potentially useful for the parser.
 # Existing Rust Ledger Parsers
 
 - ledger-parser, Marek, [crate](https://crates.io/crates/ledger-parser), [repo](https://github.com/marek-g/rust-ledger-parser)
-- https://github.com/antage/grossbuch
+- [Grossbuch](https://github.com/antage/grossbuch), @antage
 
 # Existing Ledger parsers
 Not in Rust.
