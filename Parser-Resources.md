@@ -8,7 +8,7 @@ An info-dump of resources potentially useful for the parser.
 # Existing Ledger parsers
 Not in Rust.
 
-- Tackler, [format](https://tackler.e257.fi/docs/journal/format/). See [comment](https://github.com/orgs/ledger-rs/discussions/11#discussioncomment-4479985)
+- Tackler, @35VLG84, [format](https://tackler.e257.fi/docs/journal/format/). See [comment](https://github.com/orgs/ledger-rs/discussions/11#discussioncomment-4479985)
 
 # Parser Infrastructure
 
