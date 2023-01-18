@@ -1,20 +1,24 @@
 An info-dump of resources potentially useful for the parser.
 
+Related discussion: [Which parser?](https://github.com/orgs/ledger-rs/discussions/29).
+
 # Existing Rust Ledger Parsers
 
-- ledger-parser, Marek, [crate](https://crates.io/crates/ledger-parser), [repo](https://github.com/marek-g/rust-ledger-parser)
-- [Grossbuch](https://github.com/antage/grossbuch), @antage
+- dinero uses pest
+- ledger-parser, Marek, [crate](https://crates.io/crates/ledger-parser), [repo](https://github.com/marek-g/rust-ledger-parser). Uses nom parser.
+- [Grossbuch](https://github.com/antage/grossbuch), @antage. Uses `chumsky` parser.
+- Tackler working on Rust implementation. Uses antlr.
 
 # Existing Ledger parsers
 Not in Rust.
 
 - Tackler, @35VLG84, [format](https://tackler.e257.fi/docs/journal/format/). See [comment](https://github.com/orgs/ledger-rs/discussions/11#discussioncomment-4479985)
 
-# Parser Infrastructure
+# Parser Libraries
 
 Libraries that can be used to write a parser.
 
-- https://github.com/Geal/nom
-- chumsky, [lib](https://lib.rs/crates/chumsky)
-- https://www.antlr.org/
+- nom
+- chumsky
+- antlr
 
