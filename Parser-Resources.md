@@ -18,7 +18,19 @@ Not in Rust.
 
 Libraries that can be used to write a parser.
 
-- nom
-- chumsky
-- antlr
+`antlr` (#31), chomp, glue, `plex`, pratt, `tree-sitter`
 
+LL:
+- `combine`
+- `nom` (#32)
+
+PEG parsers:
+- `chumsky`
+- `oak`
+- `pest` (#30)
+- `pom`
+- `rust-peg`
+
+LR:
+- `grmtools`/`lrpar`
+- `lalrpop`
